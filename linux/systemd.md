@@ -5,3 +5,4 @@
 - `journalctl --vacuum-time=7d` to trim old logs
 - `systemctl cat <unit>` to inspect drop-in overrides
 - `systemd-analyze blame`
+- Handle env variable overrides (`--timeout 10`)
